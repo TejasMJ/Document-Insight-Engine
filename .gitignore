@@ -1,0 +1,66 @@
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Processed Data
+data/processed/*
+!data/processed/.gitkeep
+
+# Uploaded Documents
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+# Vector Database
+storage/vector_db/*
+!storage/vector_db/.gitkeep
+
+# Local Evaluation Outputs
+data/evaluation/generated/
+data/evaluation/results/
+
+# Model and Embedding Artifacts
+models/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Application and Runtime
+.streamlit/
+instance/
+*.sqlite
+*.db
+
+# IDE and Editor
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
