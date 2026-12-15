@@ -2,6 +2,7 @@ aiohappyeyeballs==2.7.1
 aiohttp==3.14.5
 aiohttp-retry==2.9.1
 aiosignal==1.4.0
+altair==6.4.0
 annotated-doc==0.0.7
 annotated-types==0.8.0
 anyio==4.16.0
@@ -12,6 +13,7 @@ bcrypt==5.1.0
 beautifulsoup4==4.15.0
 build==1.6.1
 certifi==2026.11.20
+cffi==2.1.1
 charset-normalizer==3.5.3
 chromadb==1.5.9
 click==8.5.1
@@ -19,6 +21,7 @@ cloudpickle==3.1.3
 colorama==0.4.6
 comm==0.2.3
 contourpy==1.3.3
+cryptography==51.0.1
 cycler==0.12.1
 datasets==5.2.0
 debugpy==1.8.22
@@ -34,6 +37,8 @@ flatbuffers==26.12.11
 fonttools==4.69.1
 frozenlist==1.8.0
 fsspec==2026.9.0
+google-auth==2.63.5
+google-genai==3.9.0
 googleapis-common-protos==1.76.0
 grpcio==1.86.0
 h11==0.16.0
@@ -52,12 +57,14 @@ instructor==1.18.0
 ipykernel==7.4.0
 ipython==9.19.1
 ipython_pygments_lexers==1.2.0
+itsdangerous==2.2.0
 jedi==0.20.2
 Jinja2==3.1.6
 jiter==0.18.0
 joblib==1.6.0
 jsonpatch==1.48
 jsonpointer==3.12
+jsonref==1.1.0
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
 jupyter_client==8.10.0
@@ -118,10 +125,14 @@ protobuf==7.37.0
 psutil==7.2.2
 pure_eval==0.2.4
 pyarrow==26.0.1
+pyasn1==0.6.5
+pyasn1_modules==0.4.2
 pybase64==1.5.2
+pycparser==3.12
 pydantic==2.14.4
 pydantic-settings==2.16.4
 pydantic_core==2.50.5
+pydeck==0.9.4
 Pygments==2.21.0
 pyparsing==3.3.3
 pypdf==7.3.1
@@ -155,8 +166,9 @@ soupsieve==2.10
 SQLAlchemy==2.1.10
 stack-data==0.6.3
 starlette==1.10.0
+streamlit==1.68.0
 sympy==1.14.0
-tenacity==9.2.1
+tenacity==9.1.4
 threadpoolctl==3.8.0
 tiktoken==0.14.0
 tokenizers==0.23.3
@@ -174,6 +186,7 @@ tzdata==2026.6
 urllib3==2.8.0
 uuid_utils==0.20.0
 uvicorn==0.56.0
+watchdog==7.1.1
 watchfiles==1.3.0
 wcwidth==0.9.6
 websocket-client==1.9.2
