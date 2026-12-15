@@ -1,0 +1,13 @@
+question_id,category,question,document_name
+Q001,corporate_hr,What are the employee annual vacation accrual and carry-forward provisions?,Employee Handbook.html
+Q002,corporate_hr,What disclosures are employees required to make regarding potential conflicts of interest?,Employee Handbook.html
+Q003,corporate_hr,For what circumstances can employees use sick leave?,Employee Handbook.html
+Q004,corporate_hr,What special provisions apply to employees taking military leave?,Employee Handbook.html
+Q005,financial_business,How does Apple communicate its use and disclosure of personal data?,aapl-20250927.html
+Q006,financial_business,What judgments and assumptions are involved in preparing Apple's financial statements?,aapl-20250927.html
+Q007,financial_business,Where does Apple describe the accounting policies used in its consolidated financial statements?,aapl-20250927.html
+Q008,financial_business,What information does Apple's net sales disaggregation disclosure communicate?,aapl-20250927.html
+Q009,technical,How can indexes be created in PostgreSQL to improve query performance?,postgresql-18-A4.pdf
+Q010,technical,What is the purpose of indexes in PostgreSQL?,postgresql-18-A4.pdf
+Q011,technical,What PostgreSQL SQL command is used to create an index?,postgresql-18-A4.pdf
+Q012,technical,Where does PostgreSQL document its index-related functionality?,postgresql-18-A4.pdf

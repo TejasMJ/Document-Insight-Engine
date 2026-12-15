@@ -1,0 +1,13 @@
+question_id,reference_answer,relevant_chunk_ids
+Q001,Employees accrue vacation according to their annual allowance. The maximum vacation carried forward cannot exceed twice the annual allowance. Excess accumulated leave is forfeited at the end of the fiscal year.,"[""DOC_001_B0712_C001""]"
+Q002,Employees must disclose relevant facts about activities involving potential conflicts of interest to their supervisor.,"[""DOC_001_B0102_C001"", ""DOC_001_B0103_C001""]"
+Q003,Sick leave may be used for an employee's own illness or injury and for qualifying illness or injury involving specified family members who require personal care and attention.,"[""DOC_001_B0730_C001""]"
+Q004,"Employees on military leave receive the same benefits as employees on other paid or unpaid leaves, along with two additional special provisions.","[""DOC_001_B0615_C001""]"
+Q005,"Apple communicates its use and disclosure of personal data through its privacy policy, website information, press statements, and customer privacy notices.","[""DOC_002_B0303_C001""]"
+Q006,"Management makes judgments, assumptions, and estimates based on historical experience and reasonable assumptions when preparing financial statements and related disclosures under U.S. GAAP.","[""DOC_002_B0496_C001""]"
+Q007,"Note 1, Summary of Significant Accounting Policies, describes the accounting policies and methods used in preparing Apple's consolidated financial statements.","[""DOC_002_B0496_C001""]"
+Q008,The annual report includes disclosures about the company's net sales disaggregated by different categories.,"[""DOC_002_B0594_C001""]"
+Q009,PostgreSQL supports creating indexes using the CREATE INDEX command. Indexes can help improve query performance by providing more efficient access to table data.,"[""DOC_003_P1846_C001"", ""DOC_003_P0494_C001""]"
+Q010,Indexes provide a way to improve database query performance by allowing PostgreSQL to locate rows more efficiently.,"[""DOC_003_P0494_C001"", ""DOC_003_P0502_C001""]"
+Q011,The CREATE INDEX SQL command is used to define and create an index on a PostgreSQL table.,"[""DOC_003_P1846_C001""]"
+Q012,"PostgreSQL documents index functionality in its indexes documentation, including the material in Chapter 11.","[""DOC_003_P0494_C001""]"
